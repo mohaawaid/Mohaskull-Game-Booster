@@ -22,11 +22,12 @@
 - لقطات تلقائية لقتلاتك في VALORANT (تجريبي)
 - يجد الألعاب المثبتة على جهازك، ويخبرك هل تعمل أي لعبة على جهازك قبل تحميلها
 - أوفرلاي بسبعة أشكال، منها شكل مخصص تتحكم في عناصره وألوانه ومكانه، ويظهر أيضاً في وضع Fullscreen
+- علامة تصويب: 16 شكلاً جاهزاً، ومحرر تصمّم به علامتك، وأكواد تشاركها مع أصدقائك
 - جميع الخيارات التي تغيّر جهازك مطفأة في البداية، وأنت تفعّل ما تحتاج إليه
 - حد فريمات ذكي لكل لعبة
 - مقارنة جلساتك، وصورة لنتيجة الجلسة لمشاركتها مع أصدقائك
 - لا يثبّت أي Driver
-- يدعم العربية والإنجليزية
+- متوفر بثماني لغات، منها العربية والإنجليزية
 
 ## التثبيت
 
@@ -47,7 +48,7 @@
 
 ---
 
-Automatic game boost, session recording with stutter diagnosis, gameplay clips, an installed-games finder with a "can my PC run it" check, and an in-game overlay for Windows 10/11.
+Automatic game boost, session recording with stutter diagnosis, gameplay clips, an installed-games finder with a "can my PC run it" check, an in-game overlay and a custom crosshair for Windows 10/11, in 8 languages.
 Download **Setup** (installer) or **Portable** from the [latest release](../../releases/latest).
 
 Clip recording uses [FFmpeg](https://ffmpeg.org) (LGPL v3), downloaded unmodified on first use.

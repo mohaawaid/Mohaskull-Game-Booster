@@ -1,6 +1,12 @@
 {
   "messages": [
     {
+      "id": "release-3.1",
+      "ar": "وصل التحديث 3.1: شكل جديد، وعلامة تصويب، ولقطات أكثر ثباتاً. شاركنا رأيك في سيرفرنا على Discord.",
+      "en": "Update 3.1 is here: a new look, a crosshair and more reliable clips. Tell us what you think on our Discord server.",
+      "url": "https://discord.gg/9ma45rdK3V"
+    },
+    {
       "id": "discord-join-1",
       "ar": "انضم إلى سيرفرنا في Discord لتناقش مشاكلك واقتراحاتك معنا.",
       "en": "Join our Discord server to talk with us about problems and ideas.",
