@@ -1,6 +1,12 @@
 {
   "messages": [
     {
+      "id": "update-3.1.2",
+      "ar": "صدر التحديث 3.1.2 ويصلح أزيز صوت اللقطات. افتح «حول وتواصل» وتأكد من رقم نسختك، وإن كانت أقدم فاضغط «التحقق من التحديثات» أو حمّل آخر نسخة من صفحة الإصدارات.",
+      "en": "Update 3.1.2 fixes buzzing in clip sound. Open \"About & contact\" and check your version. If it's older, press \"Check for updates\" or download the latest version from the releases page.",
+      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest"
+    },
+    {
       "id": "update-3.1",
       "ar": "حدّث برنامجك إلى النسخة 3.1. إن لم يتحدّث وحده، افتح «حول وتواصل» واضغط «التحقق من التحديثات»، أو حمّله من صفحة الإصدارات.",
       "en": "Please update to version 3.1. If it did not update by itself, open \"About & contact\" and press \"Check for updates\", or download it from the releases page.",
