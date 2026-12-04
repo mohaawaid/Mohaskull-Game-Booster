@@ -1,6 +1,12 @@
 {
   "messages": [
     {
+      "id": "update-3.1.3",
+      "ar": "صدر التحديث 3.1.3: يمكنك الآن حذف عدة لقطات مرة واحدة، مع تحسينات في الثبات. افتح «حول وتواصل» واضغط «التحقق من التحديثات» إن لم يتحدّث برنامجك وحده.",
+      "en": "Update 3.1.3 is out: you can now delete several clips at once, plus stability fixes. Open \"About & contact\" and press \"Check for updates\" if your app did not update by itself.",
+      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest"
+    },
+    {
       "id": "update-3.1.2",
       "ar": "صدر التحديث 3.1.2 ويصلح أزيز صوت اللقطات. افتح «حول وتواصل» وتأكد من رقم نسختك، وإن كانت أقدم فاضغط «التحقق من التحديثات» أو حمّل آخر نسخة من صفحة الإصدارات.",
       "en": "Update 3.1.2 fixes buzzing in clip sound. Open \"About & contact\" and check your version. If it's older, press \"Check for updates\" or download the latest version from the releases page.",
