@@ -1,13 +1,23 @@
 {
   "messages": [
     {
+      "id": "update-3.3",
+      "date": "2026-12-11",
+      "below": "3.3.0",
+      "update": true,
+      "ar": "صدر التحديث 3.3: «وضع المنصة» لتشغيل ألعابك بيد التحكم على شاشة كاملة، وقائمة سريعة أثناء اللعب، وسجل التحديثات داخل البرنامج. اضغط الزر لتحديث برنامجك الآن.",
+      "en": "Update 3.3 is out: Console mode to play your games full screen with a controller, a quick menu while you play, and the changelog inside the app. Press the button to update your app now.",
+      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest"
+    },
+    {
       "id": "update-3.2",
       "date": "2026-12-09",
       "below": "3.2.0",
       "update": true,
       "ar": "صدر التحديث 3.2: شكل جديد، ولقطات أنعم، وأوفرلاي خاص لكل لعبة، واللغة تتغير فوراً. اضغط الزر لتحديث برنامجك الآن.",
       "en": "Update 3.2 is out: a new look, smoother clips, an overlay for each game, and the language changes right away. Press the button to update your app now.",
-      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest"
+      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest",
+      "until": "2026-12-11"
     },
     {
       "id": "update-3.1.4-now",
