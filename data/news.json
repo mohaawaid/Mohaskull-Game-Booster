@@ -1,13 +1,30 @@
 {
   "messages": [
     {
+      "id": "thanks-update-2026-12",
+      "date": "2026-12-19",
+      "below": "3.3.1",
+      "update": true,
+      "ar": "شكراً لأنك معنا! كل إصلاح وكل ميزة في Mohaskull بدأت من ملاحظاتكم. حدّث الآن إلى آخر إصدار لتحصل على أسرع أداء وأحدث المزايا.",
+      "en": "Thank you for being with us! Every fix and feature in Mohaskull started with your feedback. Update to the latest version now for the best performance and the newest features.",
+      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest"
+    },
+    {
+      "id": "thanks-discord-2026-12",
+      "date": "2026-12-19",
+      "ar": "شكراً لكل من اختار Mohaskull لألعابه! انضم إلى مجتمعنا في ديسكورد: أخبرنا بأي مشكلة تواجهك، واطلب الميزة التي تحلم بها، وشارك اللاعبين. صوتك يصنع التحديث القادم.",
+      "en": "Thank you to everyone using Mohaskull! Join our Discord community: tell us about any problem you hit, ask for the feature you want, and meet other players. Your voice builds the next update.",
+      "url": "https://discord.gg/9ma45rdK3V"
+    },
+    {
       "id": "update-3.3.1",
       "date": "2026-12-18",
       "below": "3.3.1",
       "update": true,
       "ar": "صدر التحديث 3.3.1: أخبار البرنامج في الصفحة الرئيسية، وزر «ادعم المطوّر» في «حول وتواصل»، وإصلاحات للتسجيل الكامل وللألعاب التي غُيّر اسم ملفها. اضغط الزر لتحديث برنامجك الآن.",
       "en": "Update 3.3.1 is out: app news on the home page, a \"Support the developer\" button in About & contact, and fixes for full recording and for games with a renamed file. Press the button to update your app now.",
-      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest"
+      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest",
+      "until": "2026-12-18"
     },
     {
       "id": "update-3.3",
