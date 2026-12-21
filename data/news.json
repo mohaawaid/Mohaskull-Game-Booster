@@ -1,6 +1,15 @@
 {
   "messages": [
     {
+      "id": "update-3.4",
+      "date": "2026-12-22",
+      "below": "3.4.0",
+      "update": true,
+      "ar": "صدر التحديث 3.4: صفحة الجلسات تخبرك هل كانت جلستك أسوأ من المعتاد وما الذي تغيّر، مع إصلاحات للتسجيل وتشغيل الألعاب. اضغط الزر لتحديث برنامجك الآن.",
+      "en": "Update 3.4 is out: the Sessions page tells you if a session was worse than usual and what changed, plus fixes for recording and starting games. Press the button to update your app now.",
+      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest"
+    },
+    {
       "id": "thanks-update-2026-12",
       "date": "2026-12-19",
       "below": "3.3.1",
