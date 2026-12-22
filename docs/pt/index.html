@@ -211,6 +211,69 @@ footer a:hover{color:var(--text)}
  footer{margin-top:80px}
 }
 @media (max-width:520px){.btn-sm{display:none}}
+
+/* live overlay on the hero shot: the app's Pro look */
+.shot .ov{position:absolute;z-index:2;inset-inline-end:-22px;top:13%;width:268px;text-align:start}
+.ovbox{background:rgba(8,14,12,.92);border:1px solid rgba(52,247,180,.3);border-top:3px solid var(--g);border-radius:10px;padding:12px 16px 14px;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.ovfps{display:flex;align-items:baseline;gap:8px;color:var(--sub);font-size:14px}
+.ovfps b{font-size:44px;line-height:1.1;color:var(--g);min-width:2.6ch;transition:color .2s}
+.ovbox svg{display:block;width:100%;height:52px;margin:4px 0 8px;overflow:visible}
+.ovbox polyline{fill:none;stroke:var(--g);stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.ovrow{display:grid;grid-template-columns:48px 52px 1fr;font-size:15px;line-height:1.55}
+.ovrow span{color:var(--sub)}.ovrow b{font-weight:500}
+.why{margin-top:10px;background:#1D1710;border:1px solid #5C4315;border-radius:10px;padding:12px 16px;font-size:14.5px;line-height:1.55;box-shadow:0 20px 50px rgba(0,0,0,.5);transition:opacity .35s,transform .35s cubic-bezier(.2,.8,.2,1)}
+.why b{color:#FFB020;font-weight:600}.why p{margin:2px 0 0;color:var(--text)}.why span{color:var(--sub)}
+.ov.run:not(.hit) .why{opacity:0;transform:translateY(-10px)}
+.ov.dip .ovfps b{color:#FFB020}
+.demo{display:flex;justify-content:space-between;gap:10px;margin-top:8px;font-size:13px;color:var(--sub);text-shadow:0 1px 4px #000}
+.demo button{background:none;border:0;padding:2px 4px;color:var(--text);font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* crosshair to try */
+.xh,.ses{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.xhview{position:relative;height:300px;overflow:hidden;cursor:none;touch-action:pan-y}
+.xhview .scene{position:absolute;inset:-14%;width:128%;height:128%;will-change:transform}
+.xhview .mark{position:absolute;inset:0;width:100%;height:100%}
+.xhctl{padding:20px 22px 22px;display:grid;gap:18px}
+.shapes{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+.shapes button{aspect-ratio:1;padding:0;border-radius:10px;border:1px solid var(--line2);background:var(--bg);cursor:pointer}
+.shapes button:hover{border-color:#47615A}
+.shapes button[aria-pressed=true]{border-color:var(--g);background:var(--gd)}
+.shapes svg{display:block;width:100%;height:100%}
+.colors{display:flex;gap:12px}
+.colors button{width:32px;height:32px;border-radius:50%;border:3px solid var(--card);background:var(--c);cursor:pointer;box-shadow:0 0 0 1px var(--line2)}
+.colors button[aria-pressed=true]{box-shadow:0 0 0 2px var(--text)}
+.sliders{display:grid;gap:10px}
+.sliders label{display:grid;grid-template-columns:118px 1fr 28px;align-items:center;gap:14px;font-size:15px;color:var(--sub)}
+.sliders input{width:100%;height:28px;accent-color:var(--g);cursor:pointer}
+.sliders output{color:var(--text);text-align:end}
+.sliders label.off{opacity:.4}
+
+/* session comparison: drawn once when it comes into view */
+.ses{padding:24px 26px 26px}
+.seshead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:16px}
+.seshead b{font-weight:600}.seshead span{color:var(--dim);font-size:13px}
+.chart{position:relative;margin:16px 0 20px}
+.chart svg{display:block;width:100%;height:180px}
+.chart .usual{stroke:#71807A;stroke-width:1.5;stroke-dasharray:6 6;fill:none;vector-effect:non-scaling-stroke}
+.chart .fps{fill:none;stroke:var(--g);stroke-width:2.2;stroke-linejoin:round}
+.chart .lu{position:absolute;right:0;transform:translateY(-115%);font-size:13px;color:var(--sub);background:var(--card);padding-inline-start:8px}
+.ses h4{margin:0;font-size:24px;color:#FFB020}
+.ses h5{margin:16px 0 0;font-size:15.5px;font-weight:600}
+.ses p{margin:3px 0 0;color:var(--sub);font-size:15.5px}
+.ses .try{margin-top:16px;color:var(--text)}
+.ses .try b{color:var(--g);font-weight:600}
+.ses.wait .fps{stroke-dasharray:1;stroke-dashoffset:1}
+.ses.wait .verdict,.ses.wait .chg,.ses.wait .try{opacity:0}
+.ses.go .fps{stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset 1.8s linear}
+.ses.go .verdict,.ses.go .chg,.ses.go .try{transition:opacity .4s 1.7s}
+.ses.go .chg{transition-delay:2.3s}.ses.go .try{transition-delay:2.9s}
+
+@media (max-width:1180px){.shot .ov{inset-inline-end:14px}}
+@media (max-width:900px){
+ .shot .ov{position:relative;inset:auto;top:auto;width:auto;max-width:420px;margin:-46px auto 0}
+ .xhview{height:240px}
+}
+@media (max-width:520px){.shapes{grid-template-columns:repeat(4,1fr)}.shapes button{aspect-ratio:1.5}.xhctl{padding:16px}.ses{padding:18px}.sliders label{grid-template-columns:108px 1fr 24px}}
 </style>
 </head>
 <body class="ltr">
@@ -246,7 +309,13 @@ footer a:hover{color:var(--text)}
       <div class="ctas"><a class="btn js-setup" href="https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>Baixar para Windows</a><a class="btn ghost" href="#features">Recursos</a></div>
       <div class="chips"><span class="chip">Grátis</span><span class="chip">Sem drivers</span><span class="chip">Não envia dados pessoais</span><span class="chip">8 idiomas</span></div>
       <p class="free">Grátis para Windows 10 e 11. Sem conta e sem anúncios. Versão <bdi><b class="js-ver num">3.4.0</b></bdi>, <span class="js-size" dir="auto" data-tpl="≈ {n} MB">≈ 47 MB</span></p>
-      <div class="shot"><img src="../shots/home-pt.webp" alt="Mohaskull Game Booster" width="1440" height="900" fetchpriority="high"></div>
+      <div class="shot"><img src="../shots/home-pt.webp" alt="Mohaskull Game Booster" width="1440" height="900" fetchpriority="high"><div class="ov" id="ov"><div class="ovbox" dir="ltr">
+<div class="ovfps"><b class="num" id="ov-fps">143</b><span>FPS</span></div>
+<svg viewBox="0 0 236 52" preserveAspectRatio="none" aria-hidden="true"><polyline id="ov-line" points="0,45.1 4,44.4 8,44.9 12,45.3 16,44.7 20,44.7 24,45.6 28,45.7 32,45.0 36,45.1 40,45.7 44,45.1 48,44.4 52,44.9 56,45.3 60,44.8 64,44.7 68,45.6 72,45.8 76,45.0 80,45.0 84,45.5 88,45.1 92,44.3 96,44.8 100,45.4 104,45.0 108,44.8 112,45.6 116,45.8 120,45.0 124,44.8 128,45.4 132,45.1 136,44.3 140,44.8 144,45.5 148,45.1 152,4.0 156,45.6 160,45.8 164,45.0 168,44.7 172,45.3 176,45.1 180,44.4 184,44.7 188,45.6 192,45.3 196,44.9 200,45.5 204,45.8 208,45.0 212,44.6 216,45.2 220,45.1 224,44.4 228,44.8 232,45.6 236,45.4"/></svg>
+<div class="ovrow"><span>CPU</span><b class="num" id="ov-cpu">45%</b><b class="num" id="ov-ct">72°C</b></div>
+<div class="ovrow"><span>GPU</span><b class="num" id="ov-gpu">97%</b><b class="num" id="ov-gt">70°C</b></div></div>
+<div class="demo"><span>Números de exemplo</span><button type="button" id="ov-pause" data-play="Reproduzir" hidden>Pausar</button></div>
+<div class="why"><b>Travada de 48 ms às 14:32:07</b><p><span>Causa:</span> O Discord começou a baixar uma atualização em segundo plano</p></div></div></div>
     </div>
   </section>
 
@@ -257,8 +326,20 @@ footer a:hover{color:var(--text)}
   <section id="features">
     <div class="wrap">
       <div class="head"><h2>Tudo o que você precisa em um só app</h2></div>
-      <div class="feats"><div class="feat"><div class="txt"><p class="k">Antes da partida</p><h3>Seus jogos, verificados</h3><p>Encontra os jogos instalados no seu PC e diz se um jogo vai rodar no seu PC antes de você baixar.</p></div><div class="pic"><img src="../shots/games-pt.webp" alt="" width="1215" height="830" loading="lazy" decoding="async"></div></div><div class="feat"><div class="txt"><p class="k">Enquanto você joga</p><h3>Overlay com sete estilos</h3><p>FPS, temperaturas e uso por cima do jogo, incluindo um estilo personalizado em que você controla cada elemento, cor e posição.</p></div><div class="pic"><img src="../shots/overlay-pt.webp" alt="" width="1215" height="830" loading="lazy" decoding="async"></div></div><div class="feat"><div class="txt"><p class="k">Enquanto você joga</p><h3>Sua própria mira</h3><p>16 estilos prontos, um editor para criar a sua e códigos para compartilhar com amigos. Funciona com jogos no modo Sem bordas ou Janela.</p></div><div class="pic"><img src="../shots/crosshair-pt.webp" alt="" width="1215" height="830" loading="lazy" decoding="async"></div></div><div class="feat"><div class="txt"><p class="k">Enquanto você joga</p><h3>Volume do Discord no jogo</h3><p>Abaixe o Discord em cada jogo para ouvir bem os passos. Volta ao normal quando você para de jogar.</p></div><div class="pic"><img src="../shots/audio-pt.webp" alt="" width="1215" height="830" loading="lazy" decoding="async"></div></div><div class="feat"><div class="txt"><p class="k">Depois da partida</p><h3>Clipes de jogo</h3><p>Salve os últimos 30 segundos com uma tecla ou grave a sessão inteira, corte e exporte um vídeo vertical para TikTok e Reels.</p></div><div class="pic"><img src="../shots/clips-pt.webp" alt="" width="1215" height="830" loading="lazy" decoding="async"></div></div></div>
-      <div class="more"><h3>E tem mais</h3><div class="grid"><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg><div><h4>Preparação automática</h4><p>Detecta o jogo assim que ele abre, prepara seu PC e deixa tudo como estava quando você fecha.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><div><h4>Diagnóstico de travadas</h4><p>Grava cada sessão e aponta a causa: temperatura, CPU, GPU, internet ou um app em segundo plano.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 13l4-3"/><path d="M12 2v3"/></svg><div><h4>Limite de FPS inteligente</h4><p>Um limite ajustado para cada jogo que reduz calor e travadas. Na NVIDIA funciona direto pelo driver de vídeo.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M12 3a9 9 0 0 1 0 18" fill="currentColor" stroke="none" opacity=".35"/></svg><div><h4>Cores mais vivas</h4><p>Aumente a vivacidade das cores em cada jogo e ligue ou desligue com um atalho de teclado.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0"/><path d="M5.5 12.5a10 10 0 0 1 13 0"/><path d="M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1"/></svg><div><h4>Controle de internet</h4><p>Bloqueie a internet de qualquer app ou defina horários, para nada roubar sua banda no meio da partida.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><h4>Histórico de sessões</h4><p>Compare seu desempenho entre sessões e compartilhe um card com o resultado com seus amigos.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg><div><h4>Clipes automáticos no VALORANT</h4><p>Seus melhores abates em sequência no VALORANT são salvos sozinhos enquanto você joga (beta).</p></div></div></div></div>
+      <div class="feats"><div class="feat"><div class="txt"><p class="k">Antes da partida</p><h3>Seus jogos, verificados</h3><p>Encontra os jogos instalados no seu PC e diz se um jogo vai rodar no seu PC antes de você baixar.</p></div><div class="pic"><img src="../shots/games-pt.webp" alt="" width="1215" height="830" loading="lazy" decoding="async"></div></div><div class="feat"><div class="txt"><p class="k">Enquanto você joga</p><h3>Overlay com sete estilos</h3><p>FPS, temperaturas e uso por cima do jogo, incluindo um estilo personalizado em que você controla cada elemento, cor e posição.</p></div><div class="pic"><img src="../shots/overlay-pt.webp" alt="" width="1215" height="830" loading="lazy" decoding="async"></div></div><div class="feat"><div class="txt"><p class="k">Enquanto você joga</p><h3>Sua própria mira</h3><p>16 estilos prontos, um editor para criar a sua e códigos para compartilhar com amigos. Funciona com jogos no modo Sem bordas ou Janela.</p></div><div class="xh" id="xh"><div class="xhview" role="img" aria-label="Pré-visualização"><svg class="scene" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6C93AE"/><stop offset="1" stop-color="#C9C2AC"/></linearGradient></defs>
+<rect width="1200" height="640" fill="url(#sky)"/><path d="M0 250h330V130h210v120h120V90h540v400H0z" fill="#A98F6C"/><path d="M330 130h210v18H330zM660 90h540v20H660z" fill="#C4AA84"/>
+<path d="M0 470h1200v170H0z" fill="#5E564A"/><path d="M0 470h1200v10H0z" fill="#474138"/><path d="M745 215h190v255H745z" fill="#262421"/><path d="M745 215h190v12H745z" fill="#5C4D3A"/>
+<path d="M150 360h130v112H150z" fill="#7A5B38"/><path d="M150 360h130v14H150zM150 410h130v8H150z" fill="#5B4329"/><path d="M1000 330h150v142h-150z" fill="#4C6A66"/><path d="M1000 330h150v14h-150z" fill="#3A524F"/>
+<g><path d="M596 470v-96h8v96z" fill="#3A342C"/><circle cx="600" cy="320" r="56" fill="#E9E4D8"/><circle cx="600" cy="320" r="38" fill="#C8483F"/><circle cx="600" cy="320" r="20" fill="#E9E4D8"/><circle cx="600" cy="320" r="7" fill="#C8483F"/></g>
+</svg><svg class="mark" viewBox="-84 -56 168 112" aria-hidden="true"></svg></div>
+<div class="xhctl"><div class="shapes" role="group" aria-label="Formas prontas"><button type="button" data-shape="0" aria-label="Clássico" title="Clássico" aria-pressed="true"></button><button type="button" data-shape="1" aria-label="Cruz + ponto" title="Cruz + ponto" aria-pressed="false"></button><button type="button" data-shape="2" aria-label="Ponto" title="Ponto" aria-pressed="false"></button><button type="button" data-shape="3" aria-label="Formato T" title="Formato T" aria-pressed="false"></button><button type="button" data-shape="4" aria-label="Formato X" title="Formato X" aria-pressed="false"></button><button type="button" data-shape="5" aria-label="Círculo + ponto" title="Círculo + ponto" aria-pressed="false"></button><button type="button" data-shape="6" aria-label="Círculo + cruz" title="Círculo + cruz" aria-pressed="false"></button><button type="button" data-shape="7" aria-label="Atirador" title="Atirador" aria-pressed="false"></button></div><div class="colors" role="group" aria-label="Cor"><button type="button" data-color="00FF00" style="--c:#00FF00" aria-label="#00FF00" aria-pressed="true"></button><button type="button" data-color="00FFFF" style="--c:#00FFFF" aria-label="#00FFFF" aria-pressed="false"></button><button type="button" data-color="FFFF00" style="--c:#FFFF00" aria-label="#FFFF00" aria-pressed="false"></button><button type="button" data-color="FF00FF" style="--c:#FF00FF" aria-label="#FF00FF" aria-pressed="false"></button><button type="button" data-color="FF4655" style="--c:#FF4655" aria-label="#FF4655" aria-pressed="false"></button><button type="button" data-color="FFFFFF" style="--c:#FFFFFF" aria-label="#FFFFFF" aria-pressed="false"></button></div>
+<div class="sliders"><label><span>Comprimento</span><input type="range" data-k="len" min="1" max="20" value="6"><output class="num">6</output></label><label><span>Espaço</span><input type="range" data-k="gap" min="0" max="14" value="3"><output class="num">3</output></label><label><span>Espessura</span><input type="range" data-k="w" min="1" max="6" value="2"><output class="num">2</output></label></div></div></div></div><div class="feat"><div class="txt"><p class="k">Enquanto você joga</p><h3>Volume do Discord no jogo</h3><p>Abaixe o Discord em cada jogo para ouvir bem os passos. Volta ao normal quando você para de jogar.</p></div><div class="pic"><img src="../shots/audio-pt.webp" alt="" width="1215" height="830" loading="lazy" decoding="async"></div></div><div class="feat"><div class="txt"><p class="k">Depois da partida</p><h3>Clipes de jogo</h3><p>Salve os últimos 30 segundos com uma tecla ou grave a sessão inteira, corte e exporte um vídeo vertical para TikTok e Reels.</p></div><div class="pic"><img src="../shots/clips-pt.webp" alt="" width="1215" height="830" loading="lazy" decoding="async"></div></div><div class="feat"><div class="txt"><p class="k">Depois da partida</p><h3>Diagnóstico de travadas</h3><p>Grava cada sessão e aponta a causa: temperatura, CPU, GPU, internet ou um app em segundo plano.</p></div><div class="ses" id="ses"><div class="seshead"><b>VALORANT, 42 minutos</b><span>Números de exemplo</span></div>
+<div class="chart" dir="ltr"><svg viewBox="0 0 600 180" preserveAspectRatio="none" aria-hidden="true"><path class="usual" d="M0 37.8H600"/><polyline class="fps" pathLength="1" points="0.0,39.4 7.2,28.8 14.5,39.2 21.7,39.5 28.9,30.5 36.1,42.3 43.4,51.8 50.6,40.1 57.8,39.9 65.1,48.3 72.3,36.4 79.5,29.2 86.7,42.9 94.0,43.7 101.2,36.8 108.4,49.6 115.7,55.7 122.9,42.0 130.1,42.9 137.3,51.3 144.6,40.8 151.8,39.1 159.0,56.3 166.3,57.6 173.5,52.4 180.7,66.0 188.0,69.9 195.2,56.8 202.4,61.9 209.6,73.2 216.9,66.6 224.1,71.3 231.3,91.5 238.6,92.4 245.8,88.5 253.0,102.4 260.2,104.4 267.5,93.0 274.7,102.2 281.9,114.8 289.2,109.3 296.4,115.9 303.6,133.5 310.8,129.0 318.1,122.2 325.3,133.2 332.5,131.2 339.8,119.6 347.0,130.4 354.2,141.0 361.4,133.2 368.7,138.4 375.9,150.9 383.1,140.5 390.4,132.1 397.6,142.0 404.8,138.4 412.0,128.9 419.3,141.9 426.5,150.4 433.7,140.4 441.0,144.3 448.2,152.8 455.4,139.2 462.7,132.4 469.9,143.8 477.1,140.5 484.3,133.7 491.6,148.1 498.8,153.4 506.0,141.0 513.3,144.2 520.5,149.9 527.7,135.5 534.9,132.3 542.2,145.9 549.4,142.8 556.6,137.8 563.9,151.9 571.1,153.0 578.3,138.5 585.5,142.0 592.8,146.6 600.0,133.3"/></svg><span class="lu num" style="top:21.0%">142 FPS</span></div>
+<div class="verdict"><h4>Pior que o normal</h4><p>O FPS médio foi 118, normalmente 142 (das últimas 5 sessões)</p></div>
+<div class="chg"><h5>O que mudou desta vez</h5><p>Temperatura da CPU 94°, normalmente 82°</p></div>
+<p class="try"><b>Tente isto:</b> Verifique se as saídas de ar não estão bloqueadas.</p></div></div></div>
+      <div class="more"><h3>E tem mais</h3><div class="grid"><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg><div><h4>Preparação automática</h4><p>Detecta o jogo assim que ele abre, prepara seu PC e deixa tudo como estava quando você fecha.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 13l4-3"/><path d="M12 2v3"/></svg><div><h4>Limite de FPS inteligente</h4><p>Um limite ajustado para cada jogo que reduz calor e travadas. Na NVIDIA funciona direto pelo driver de vídeo.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M12 3a9 9 0 0 1 0 18" fill="currentColor" stroke="none" opacity=".35"/></svg><div><h4>Cores mais vivas</h4><p>Aumente a vivacidade das cores em cada jogo e ligue ou desligue com um atalho de teclado.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0"/><path d="M5.5 12.5a10 10 0 0 1 13 0"/><path d="M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1"/></svg><div><h4>Controle de internet</h4><p>Bloqueie a internet de qualquer app ou defina horários, para nada roubar sua banda no meio da partida.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><h4>Histórico de sessões</h4><p>Compare seu desempenho entre sessões e compartilhe um card com o resultado com seus amigos.</p></div></div><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg><div><h4>Clipes automáticos no VALORANT</h4><p>Seus melhores abates em sequência no VALORANT são salvos sozinhos enquanto você joga (beta).</p></div></div></div></div>
       <div class="trust"><p><b>Você no controle.</b> Toda opção que altera seu PC começa desligada: você ativa só o que precisa. Seus dados ficam no seu PC.</p></div>
     </div>
   </section>
@@ -366,6 +447,91 @@ footer a:hover{color:var(--text)}
       var sel = function () { getSelection().selectAllChildren(sa); };
       if (navigator.clipboard) navigator.clipboard.writeText(sa.textContent).then(done, sel); else sel();
     };
+  }
+})();
+</script>
+<script>(function () {
+  var $ = function (i) { return document.getElementById(i); }, NS = "http://www.w3.org/2000/svg";
+  var still = matchMedia("(prefers-reduced-motion: reduce)").matches, io = "IntersectionObserver" in window;
+
+  // Overlay: 12 samples a second, one hitch per 16 s round. Stops off screen, in a hidden tab, and on Pause. Many players turn Windows animations off: they get the finished picture and a Play button
+  var ov = $("ov"), btn = $("ov-pause"), seen = false, paused = still, timer = 0, n = 0, ft = [];
+  var set = function (id, v) { $(id).textContent = v; };
+  function frame(hit) { return hit ? 48 : 6.95 + Math.random() * 1.1 - 0.5; }
+  function tick() {
+    var at = n++ % 192, hit = at === 48;
+    ft.push(frame(hit)); ft.shift();
+    $("ov-line").setAttribute("points", ft.map(function (v, i) { return i * 4 + "," + (52 - v).toFixed(1); }).join(" "));
+    if (hit || at % 6 === 0) set("ov-fps", at >= 48 && at < 58 ? 126 : 142 + Math.floor(Math.random() * 3));
+    if (at % 12 === 0) {
+      var c = 44 + Math.floor(Math.random() * 5);
+      set("ov-cpu", (at >= 48 && at < 72 ? c + 23 : c) + "%"); set("ov-ct", 71 + Math.floor(Math.random() * 3) + "°C");
+      set("ov-gpu", 95 + Math.floor(Math.random() * 4) + "%"); set("ov-gt", 70 + Math.floor(Math.random() * 2) + "°C");
+    }
+    ov.classList.toggle("dip", at >= 48 && at < 58);
+    ov.classList.toggle("hit", at >= 58 && at < 156);
+  }
+  function update() {
+    var on = seen && !paused && !document.hidden;
+    if (on) ov.classList.add("run");
+    if (on && !timer) timer = setInterval(tick, 83);
+    if (!on && timer) { clearInterval(timer); timer = 0; }
+  }
+  if (ov && io) {
+    for (var i = 0; i < 60; i++) ft.push(frame(false));
+    var word = btn.textContent, name = function () { btn.textContent = paused ? btn.getAttribute("data-play") : word; };
+    btn.hidden = false; name();
+    btn.onclick = function () { paused = !paused; name(); update(); };
+    new IntersectionObserver(function (e) { seen = e[e.length - 1].isIntersecting; update(); }).observe(ov);
+    document.addEventListener("visibilitychange", update);
+    update();
+  }
+
+  // Crosshair: same numbers as the app's ready shapes
+  var xh = $("xh");
+  if (xh) {
+    var S = [
+      { inner: 1, len: 6, gap: 3, w: 2, c: "00FF00" }, { inner: 1, dot: 2, len: 5, gap: 4, w: 2, c: "00FFFF" }, { dot: 4, len: 6, gap: 3, w: 2, c: "FFFFFF" },
+      { inner: 1, t: 1, len: 6, gap: 3, w: 2, c: "FFFF00" }, { inner: 1, rot: 1, len: 5, gap: 3, w: 2, c: "FFFFFF" }, { dot: 2, ring: 9, len: 6, gap: 3, w: 2, c: "FFFFFF" },
+      { inner: 1, ring: 14, len: 4, gap: 3, w: 2, c: "00FFFF" }, { inner: 1, dot: 1, len: 16, gap: 6, w: 1, c: "FF4655" }];
+    var cur = Object.assign({}, S[0]);
+    var draw = function (svg, x) {
+      svg.textContent = "";
+      var g = document.createElementNS(NS, "g"); if (x.rot) g.setAttribute("transform", "rotate(45)"); svg.append(g);
+      var el = function (name, a) { var e = document.createElementNS(NS, name); for (var k in a) e.setAttribute(k, a[k]); g.append(e); };
+      var box = function (X, Y, W, H) { el("rect", { x: X, y: Y, width: W, height: H, fill: "#" + x.c, stroke: "#000", "stroke-opacity": .6, "stroke-width": 1, "paint-order": "stroke" }); };
+      var h = x.w / 2;
+      if (x.ring) { el("circle", { r: x.ring, fill: "none", stroke: "#000", "stroke-opacity": .6, "stroke-width": 3 }); el("circle", { r: x.ring, fill: "none", stroke: "#" + x.c, "stroke-width": 1.4 }); }
+      if (x.inner) { box(x.gap, -h, x.len, x.w); box(-x.gap - x.len, -h, x.len, x.w); box(-h, x.gap, x.w, x.len); if (!x.t) box(-h, -x.gap - x.len, x.w, x.len); }
+      if (x.dot) box(-x.dot / 2, -x.dot / 2, x.dot, x.dot);
+    };
+    var mark = xh.querySelector(".mark"), all = function (q) { return [].slice.call(xh.querySelectorAll(q)); };
+    var render = function () {
+      draw(mark, cur);
+      all("[data-color]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-color") === cur.c); });
+      all("[data-k]").forEach(function (r) { r.value = cur[r.getAttribute("data-k")]; r.nextElementSibling.textContent = r.value; r.disabled = !cur.inner; r.parentNode.classList.toggle("off", !cur.inner); });
+    };
+    all("[data-shape]").forEach(function (b, i) {
+      var v = document.createElementNS(NS, "svg"); v.setAttribute("viewBox", "-24 -24 48 48"); draw(v, S[i]); b.append(v);
+      b.onclick = function () { cur = Object.assign({}, S[i]); all("[data-shape]").forEach(function (o) { o.setAttribute("aria-pressed", o === b); }); render(); };
+    });
+    all("[data-color]").forEach(function (b) { b.onclick = function () { cur.c = b.getAttribute("data-color"); render(); }; });
+    all("[data-k]").forEach(function (r) { r.oninput = function () { cur[r.getAttribute("data-k")] = +r.value; render(); }; });
+    render();
+    // Moving the pointer turns the view, like aiming
+    var view = xh.querySelector(".xhview"), scene = xh.querySelector(".scene");
+    view.addEventListener("pointermove", function (e) {
+      var r = view.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      scene.style.transform = "translate(" + (-x * r.width * .26).toFixed(1) + "px," + (-y * r.height * .26).toFixed(1) + "px)";
+    });
+  }
+
+  // Session: the line draws once, then the verdict and its reason
+  var ses = $("ses");
+  if (ses && io && !still) {
+    ses.classList.add("wait");
+    var o = new IntersectionObserver(function (e) { if (!e[e.length - 1].isIntersecting) return; o.disconnect(); ses.classList.add("go"); ses.classList.remove("wait"); }, { threshold: .45 });
+    o.observe(ses);
   }
 })();
 </script>
