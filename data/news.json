@@ -1,13 +1,23 @@
 {
   "messages": [
     {
+      "id": "update-3.4.1",
+      "date": "2026-12-23",
+      "below": "3.4.1",
+      "update": true,
+      "ar": "صدر التحديث 3.4.1: الأوفرلاي وقراءة الفريمات يتبعان اللعبة التي أمامك دائماً، مع إصلاحات من تقاريركم. اضغط الزر لتحديث برنامجك الآن.",
+      "en": "Update 3.4.1 is out: the overlay and the FPS reading now follow the game in front of you, plus fixes from your reports. Press the button to update your app now.",
+      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest"
+    },
+    {
       "id": "update-3.4",
       "date": "2026-12-22",
       "below": "3.4.0",
       "update": true,
       "ar": "صدر التحديث 3.4: صفحة الجلسات تخبرك هل كانت جلستك أسوأ من المعتاد وما الذي تغيّر، مع إصلاحات للتسجيل وتشغيل الألعاب. اضغط الزر لتحديث برنامجك الآن.",
       "en": "Update 3.4 is out: the Sessions page tells you if a session was worse than usual and what changed, plus fixes for recording and starting games. Press the button to update your app now.",
-      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest"
+      "url": "https://github.com/mohaawaid/Mohaskull-Game-Booster/releases/latest",
+      "until": "2026-12-23"
     },
     {
       "id": "thanks-update-2026-12",
